@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Universties</string>
+    <string name="ainshams_university">Ain-shams University</string>
+    <string name="helwan_university">Helwan University</string>
+    <string name="cairo_university">Cairo University</string>
+    <string name="alexandria_university">Alexandria University</string>
+    <string name="exit_app_title">Exit App</string>
+    <string name="exit_app_message">Are you sure you want to exit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+</resources>

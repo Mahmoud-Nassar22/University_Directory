@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Universties</string>
+    <string name="ainshams_university">جامعة عين شمس</string>
+    <string name="helwan_university">جامعة حلوان</string>
+    <string name="cairo_university">جامعة القاهرة</string>
+    <string name="alexandria_university">جامعة الاسكندرية</string>
+    <string name="exit_app_title">>خروج من التطبيق</string>
+    <string name="exit_app_message">هل أنت متأكد أنك تريد الخروج؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+
+</resources>
